@@ -1,5 +1,5 @@
-# Servis SAM
+# Servis SAM — Sumber Abadi Motor Samarinda
 
-Aplikasi Servis SAM: [Buka Servis SAM](https://claude.ai/artifact/7sdHUvpui7eiUSpoNZhy9V)
+Booking servis, kartu member diskon 5%, belanja Shopee, dan lokasi toko.
 
-https://claude.ai/artifact/7sdHUvpui7eiUSpoNZhy9V
+Situs: https://sumberabadimotor99-droid.github.io/SAM/

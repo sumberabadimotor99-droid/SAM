@@ -133,23 +133,8 @@
         </ul>
         <div class="next" id="nextDate"></div>
 
-        <form id="memberForm">
-          <label for="mNama">Nama</label>
-          <input id="mNama" required placeholder="Nama lengkap">
-          <label for="mDob">Tanggal lahir</label>
-          <input id="mDob" type="date" required>
-          <label for="mHp">Nomor HP / WhatsApp</label>
-          <input id="mHp" type="tel" required inputmode="tel" placeholder="08xxxxxxxxxx" pattern="[0-9+\s\-]{9,16}">
-          <label for="mEmail">Email</label>
-          <input id="mEmail" type="email" required placeholder="nama@email.com">
-          <button class="btn submit" type="submit">Buat Kartu Member</button>
-        </form>
-
-        <div class="ok" id="memberOk" hidden>
-          <p>✅ Data sudah siap. Kirim ke WhatsApp toko, lalu ambil kartu member di bengkel.</p>
-          <a class="btn submit" id="sendMember" target="_blank" rel="noopener">💬 Kirim Data via WhatsApp</a>
-        </div>
-        <p class="hint">Data hanya dipakai untuk pendaftaran member dan dikirim lewat WhatsApp ke toko.</p>
+        <a class="btn submit" href="https://sumberabadimotor99-droid.github.io/DAFTAR-MEMBER/" target="_blank" rel="noopener">💳 Daftar Kartu Member Gratis</a>
+        <p class="hint">Isi data di halaman pendaftaran, lalu ambil kartu member di bengkel.</p>
       </div>
     </details>
 
@@ -227,16 +212,6 @@
     nt.toLocaleDateString("id-ID",{weekday:"long",day:"numeric",month:"long",year:"numeric"})+") — "+
     (diff===0?"<b>hari ini!</b>":diff+" hari lagi");
 
-  // Daftar member -> kirim ke WhatsApp
-  $("memberForm").addEventListener("submit",function(e){
-    e.preventDefault();
-    var cd = {nama:$("mNama").value.trim(),dob:fmtDate($("mDob").value),hp:$("mHp").value.trim(),email:$("mEmail").value.trim()};
-    $("sendMember").href = "https://wa.me/"+WA+"?text="+encodeURIComponent(
-      "Halo Sumber Abadi Motor, saya mendaftar kartu member:\n• Nama: "+cd.nama+
-      "\n• Tgl lahir: "+cd.dob+"\n• Nomor: "+cd.hp+"\n• Email: "+cd.email);
-    $("memberOk").hidden = false;
-    $("memberOk").scrollIntoView({behavior:"smooth",block:"center"});
-  });
 })();
 </script>
 </body>
